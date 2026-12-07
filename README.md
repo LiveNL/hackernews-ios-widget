@@ -2,6 +2,8 @@
 
 A [Scriptable](https://scriptable.app) widget that shows the top 10 Hacker News stories on your iPhone home screen, with live data straight from the official HN API.
 
+Write-up: [A Hacker News iPhone widget in Scriptable, no server](https://jordiwippert.nl/posts/2026-02-25-hackernews-ios-widget/)
+
 <img width="301" height="655" alt="Widget preview" src="https://github.com/user-attachments/assets/f5e1f3ed-fb2e-44d3-b5e8-dfdbf04d831e" />
 
 
